@@ -18,7 +18,7 @@ for i in range(len(jeez)-2):
     br=False
     for f in tr:
         if not int(f)%2: br=True
-    if sum(tr)>mi:
+    if sum(tr)<=mi:
         br=True
     if br:
         continue

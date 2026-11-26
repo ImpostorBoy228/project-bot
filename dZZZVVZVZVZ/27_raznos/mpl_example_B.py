@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from math import dist
 
-f = open("./271B.txt").readlines()
+f = open("./5B").readlines()
 d=[]
 for s in f:
     a = s.strip().split()
